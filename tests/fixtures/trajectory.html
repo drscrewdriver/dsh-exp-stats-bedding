@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>trajectory — adjacent overlay view that must never be painted</title>
+  <link rel="stylesheet" href="./baseline.css">
+</head>
+<body data-dsh-maid-atelier>
+  <!-- Negative fixture: shares data-conversation-composer-overlay, but its FIRST child is not role=region. -->
+  <div class="app-frame frame-wide">
+    <div class="root era-b" data-conversation-composer-overlay="">
+      <div class="scroll" data-view="trajectory">
+        <div class="trajectory-pane">
+          <table class="trajectory-table" aria-label="Trajectory">
+            <tbody>
+              <tr><td>tool call</td><td>read_file</td><td>12 ms</td></tr>
+              <tr><td>tool call</td><td>apply_patch</td><td>31 ms</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="toolbar"><span class="pill">Trajectory controls</span></div>
+    </div>
+  </div>
+</body>
+</html>

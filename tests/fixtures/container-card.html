@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>container-card — Era B stats view in card layout (container < 1024px)</title>
+  <link rel="stylesheet" href="./baseline.css">
+</head>
+<body data-dsh-maid-atelier>
+  <!-- Era B: same DOM as container-wide, only the frame width differs (720px); @container stats turns rows into cards that own their surfaces. -->
+  <div class="app-frame frame-card">
+    <div class="root era-b" data-conversation-composer-overlay="">
+      <div class="scroll" role="region" aria-label="Statistics" tabindex="0">
+        <table class="table" aria-label="Statistics">
+          <colgroup><col><col><col><col></colgroup>
+          <thead>
+            <tr><th class="thLeft">Scope</th><th class="th">Prompt</th><th class="th">Did</th><th class="th">Total time</th></tr>
+          </thead>
+          <tbody>
+            <tr class="turnRow" data-turn="1">
+              <td class="turnCell">Turn 1</td><td class="turnMetric">Refactor the stats view</td><td class="turnMetric">Edited 3 files</td><td class="turnMetric">18.2s</td>
+            </tr>
+            <tr class="stepRow">
+              <td class="turnCell">Step 1</td><td class="turnMetric">Read sources</td><td class="turnMetric">6 calls</td><td class="turnMetric">4.1s</td>
+            </tr>
+            <tr class="eventRow">
+              <td class="turnCell">Notice</td><td class="promptCell">Compaction</td><td class="stepDid">context trimmed</td><td class="turnMetric">—</td>
+            </tr>
+            <tr class="turnRow" data-turn="2">
+              <td class="turnCell">Turn 2</td><td class="turnMetric">Run the suite</td><td class="turnMetric">Edited 1 file</td><td class="turnMetric">22.7s</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr class="totalsRow"><td class="totalsLabel" colspan="3">Total · 2 turns</td><td class="turnMetric">40.9s</td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <div class="toolbar" >
+        <button type="button" class="pill optionsToggle">Display options</button>
+        <div class="controls">
+          <span class="control"><span>Show totals</span><span class="switch"></span></span>
+          <span class="control"><span>Show events</span><span class="switch"></span></span>
+          <span class="pill">Compact</span>
+          <span class="pill">Wide</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

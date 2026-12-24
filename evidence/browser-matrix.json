@@ -1,0 +1,4659 @@
+{
+ "generatedBy": "tests/browser-matrix.mjs",
+ "assertions": {
+  "total": 190,
+  "pass": 190,
+  "fail": 0
+ },
+ "checks": [
+  {
+   "case": "legacy-stats-light",
+   "name": "effect label",
+   "pass": true,
+   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "baseline had no plugin style",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "style#id present after apply",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "style carries both stylesheet segments",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "body attributes",
+   "pass": true,
+   "detail": "{\"maid\":true,\"dark\":false}"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "target rule matches (table)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "target rule matches (toolbar)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "geometry and box model unchanged by the patch (root/table/toolbar)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "only background changed on root",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(248, 250, 255, 0.72) expected rgba(248,250,255,0.722)"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(248, 250, 255, 0.72) expected rgba(248,250,255,0.722)"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "background-color: rowCard",
+   "pass": true,
+   "detail": "rowCard got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "rowCard baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "rowCard baseline host colour",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "background-color: totalsRow",
+   "pass": true,
+   "detail": "totalsRow got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "totalsRow baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "totalsRow baseline host colour",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "toolbar matched is root last div",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "table sits directly in the first-child region",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "Era A root declares no stats container",
+   "pass": true,
+   "detail": "none/normal"
+  },
+  {
+   "case": "legacy-stats-light",
+   "name": "body token --dsw-alias-bg-layer-1 = #f8faffb8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "effect label",
+   "pass": true,
+   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "baseline had no plugin style",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "style#id present after apply",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "style carries both stylesheet segments",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "body attributes",
+   "pass": true,
+   "detail": "{\"maid\":true,\"dark\":true}"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "target rule matches (table)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "target rule matches (toolbar)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "geometry and box model unchanged by the patch (root/table/toolbar)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "only background changed on root",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "dark attribute applied",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(18, 31, 67, 0.9) expected rgba(18,31,67,0.902)"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(18, 31, 67, 0.9) expected rgba(18,31,67,0.902)"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "background-color: rowCard",
+   "pass": true,
+   "detail": "rowCard got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "rowCard baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "rowCard baseline host colour",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "background-color: totalsRow",
+   "pass": true,
+   "detail": "totalsRow got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "totalsRow baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "totalsRow baseline host colour",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "toolbar matched is root last div",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "table sits directly in the first-child region",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "Era A root declares no stats container",
+   "pass": true,
+   "detail": "none/normal"
+  },
+  {
+   "case": "legacy-stats-dark",
+   "name": "body token --dsw-alias-bg-layer-1 = #121f43e6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-light",
+   "name": "effect label",
+   "pass": true,
+   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "baseline had no plugin style",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-light",
+   "name": "style#id present after apply",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-light",
+   "name": "style carries both stylesheet segments",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-light",
+   "name": "body attributes",
+   "pass": true,
+   "detail": "{\"maid\":true,\"dark\":false}"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "target rule matches (table)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "target rule matches (toolbar)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "geometry and box model unchanged by the patch (root/table/toolbar)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-light",
+   "name": "only background changed on root",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(248, 250, 255, 0.72) expected rgba(248,250,255,0.722)"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(248, 250, 255, 0.72) expected rgba(248,250,255,0.722)"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "background-color: rowCard",
+   "pass": true,
+   "detail": "rowCard got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "rowCard baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "rowCard baseline host colour",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "background-color: eventRow",
+   "pass": true,
+   "detail": "eventRow got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "eventRow baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "eventRow baseline host colour",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "toolbar matched is root last div",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-light",
+   "name": "table sits directly in the first-child region",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-light",
+   "name": "root declares named container stats",
+   "pass": true,
+   "detail": "stats/inline-size"
+  },
+  {
+   "case": "container-wide-light",
+   "name": "container width >= 1024 (1198)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-light",
+   "name": "body token --dsw-alias-bg-layer-1 = #f8faffb8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "effect label",
+   "pass": true,
+   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "baseline had no plugin style",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "style#id present after apply",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "style carries both stylesheet segments",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "body attributes",
+   "pass": true,
+   "detail": "{\"maid\":true,\"dark\":true}"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "target rule matches (table)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "target rule matches (toolbar)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "geometry and box model unchanged by the patch (root/table/toolbar)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "only background changed on root",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "dark attribute applied",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(18, 31, 67, 0.9) expected rgba(18,31,67,0.902)"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(18, 31, 67, 0.9) expected rgba(18,31,67,0.902)"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "background-color: rowCard",
+   "pass": true,
+   "detail": "rowCard got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "rowCard baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "rowCard baseline host colour",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "background-color: eventRow",
+   "pass": true,
+   "detail": "eventRow got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "eventRow baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "eventRow baseline host colour",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "toolbar matched is root last div",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "table sits directly in the first-child region",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "root declares named container stats",
+   "pass": true,
+   "detail": "stats/inline-size"
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "container width >= 1024 (1198)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-wide-dark",
+   "name": "body token --dsw-alias-bg-layer-1 = #121f43e6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-light",
+   "name": "effect label",
+   "pass": true,
+   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+  },
+  {
+   "case": "container-card-light",
+   "name": "baseline had no plugin style",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-light",
+   "name": "style#id present after apply",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-light",
+   "name": "style carries both stylesheet segments",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-light",
+   "name": "body attributes",
+   "pass": true,
+   "detail": "{\"maid\":true,\"dark\":false}"
+  },
+  {
+   "case": "container-card-light",
+   "name": "target rule matches (table)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "container-card-light",
+   "name": "target rule matches (toolbar)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "container-card-light",
+   "name": "geometry and box model unchanged by the patch (root/table/toolbar)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-light",
+   "name": "only background changed on root",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(248, 250, 255, 0.72) expected rgba(248,250,255,0.722)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "background-color: rowCard",
+   "pass": true,
+   "detail": "rowCard got rgba(248, 250, 255, 0.72) expected rgba(248,250,255,0.722)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "rowCard baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(248, 250, 255, 0.72) -> rgba(248, 250, 255, 0.72)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "rowCard baseline host colour",
+   "pass": true,
+   "detail": "rgba(248, 250, 255, 0.72)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "background-color: eventRow",
+   "pass": true,
+   "detail": "eventRow got rgba(235, 240, 250, 0.84) expected rgba(235,240,250,0.839)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "eventRow baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(235, 240, 250, 0.84) -> rgba(235, 240, 250, 0.84)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "eventRow baseline host colour",
+   "pass": true,
+   "detail": "rgba(235, 240, 250, 0.84)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "background-color: totalsRow",
+   "pass": true,
+   "detail": "totalsRow got rgba(248, 250, 255, 0.72) expected rgba(248,250,255,0.722)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "totalsRow baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(248, 250, 255, 0.72) -> rgba(248, 250, 255, 0.72)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "totalsRow baseline host colour",
+   "pass": true,
+   "detail": "rgba(248, 250, 255, 0.72)"
+  },
+  {
+   "case": "container-card-light",
+   "name": "toolbar matched is root last div",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-light",
+   "name": "table sits directly in the first-child region",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-light",
+   "name": "root declares named container stats",
+   "pass": true,
+   "detail": "stats/inline-size"
+  },
+  {
+   "case": "container-card-light",
+   "name": "container width < 1024 (718)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-light",
+   "name": "body token --dsw-alias-bg-layer-1 = #f8faffb8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-dark",
+   "name": "effect label",
+   "pass": true,
+   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "baseline had no plugin style",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-dark",
+   "name": "style#id present after apply",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-dark",
+   "name": "style carries both stylesheet segments",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-dark",
+   "name": "body attributes",
+   "pass": true,
+   "detail": "{\"maid\":true,\"dark\":true}"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "target rule matches (table)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "target rule matches (toolbar)",
+   "pass": true,
+   "detail": "got 1"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "geometry and box model unchanged by the patch (root/table/toolbar)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-dark",
+   "name": "only background changed on root",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "dark attribute applied",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-dark",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(18, 31, 67, 0.9) expected rgba(18,31,67,0.902)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "background-color: rowCard",
+   "pass": true,
+   "detail": "rowCard got rgba(18, 31, 67, 0.9) expected rgba(18,31,67,0.902)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "rowCard baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(18, 31, 67, 0.9) -> rgba(18, 31, 67, 0.9)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "rowCard baseline host colour",
+   "pass": true,
+   "detail": "rgba(18, 31, 67, 0.9)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "background-color: eventRow",
+   "pass": true,
+   "detail": "eventRow got rgba(24, 40, 80, 0.92) expected rgba(24,40,80,0.922)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "eventRow baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(24, 40, 80, 0.92) -> rgba(24, 40, 80, 0.92)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "eventRow baseline host colour",
+   "pass": true,
+   "detail": "rgba(24, 40, 80, 0.92)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "background-color: totalsRow",
+   "pass": true,
+   "detail": "totalsRow got rgba(18, 31, 67, 0.9) expected rgba(18,31,67,0.902)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "totalsRow baseline untouched by plugin",
+   "pass": true,
+   "detail": "rgba(18, 31, 67, 0.9) -> rgba(18, 31, 67, 0.9)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "totalsRow baseline host colour",
+   "pass": true,
+   "detail": "rgba(18, 31, 67, 0.9)"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "toolbar matched is root last div",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-dark",
+   "name": "table sits directly in the first-child region",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-dark",
+   "name": "root declares named container stats",
+   "pass": true,
+   "detail": "stats/inline-size"
+  },
+  {
+   "case": "container-card-dark",
+   "name": "container width < 1024 (718)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "container-card-dark",
+   "name": "body token --dsw-alias-bg-layer-1 = #121f43e6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "trajectory-light",
+   "name": "effect label",
+   "pass": true,
+   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+  },
+  {
+   "case": "trajectory-light",
+   "name": "baseline had no plugin style",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "trajectory-light",
+   "name": "style#id present after apply",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "trajectory-light",
+   "name": "style carries both stylesheet segments",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "trajectory-light",
+   "name": "body attributes",
+   "pass": true,
+   "detail": "{\"maid\":true,\"dark\":false}"
+  },
+  {
+   "case": "trajectory-light",
+   "name": "target rule matches (table)",
+   "pass": true,
+   "detail": "got 0"
+  },
+  {
+   "case": "trajectory-light",
+   "name": "target rule matches (toolbar)",
+   "pass": true,
+   "detail": "got 0"
+  },
+  {
+   "case": "trajectory-light",
+   "name": "geometry and box model unchanged by the patch (root/table/toolbar)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "trajectory-light",
+   "name": "only background changed on root",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "trajectory-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "trajectory-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "trajectory-light",
+   "name": "table stays unpainted",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "trajectory-light",
+   "name": "toolbar stays unpainted",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "trajectory-light",
+   "name": "body token --dsw-alias-bg-layer-1 = #f8faffb8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "no-maid-light",
+   "name": "effect label",
+   "pass": true,
+   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+  },
+  {
+   "case": "no-maid-light",
+   "name": "baseline had no plugin style",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "no-maid-light",
+   "name": "style#id present after apply",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "no-maid-light",
+   "name": "style carries both stylesheet segments",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "no-maid-light",
+   "name": "body attributes",
+   "pass": true,
+   "detail": "{\"maid\":false,\"dark\":false}"
+  },
+  {
+   "case": "no-maid-light",
+   "name": "target rule matches (table)",
+   "pass": true,
+   "detail": "got 0"
+  },
+  {
+   "case": "no-maid-light",
+   "name": "target rule matches (toolbar)",
+   "pass": true,
+   "detail": "got 0"
+  },
+  {
+   "case": "no-maid-light",
+   "name": "geometry and box model unchanged by the patch (root/table/toolbar)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "no-maid-light",
+   "name": "only background changed on root",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "no-maid-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "no-maid-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "no-maid-light",
+   "name": "table stays unpainted",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "no-maid-light",
+   "name": "toolbar stays unpainted",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "effect label",
+   "pass": true,
+   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "baseline had no plugin style",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "style#id present after apply",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "style carries both stylesheet segments",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "body attributes",
+   "pass": true,
+   "detail": "{\"maid\":true,\"dark\":false}"
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "target rule matches (table)",
+   "pass": true,
+   "detail": "got 0"
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "target rule matches (toolbar)",
+   "pass": true,
+   "detail": "got 0"
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "geometry and box model unchanged by the patch (root/table/toolbar)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "only background changed on root",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "background-color: undefined",
+   "pass": true,
+   "detail": "undefined got rgba(0, 0, 0, 0) expected rgba(0,0,0,0.000)"
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "table stays unpainted",
+   "pass": true,
+   "detail": "rgba(0, 0, 0, 0) -> rgba(0, 0, 0, 0)"
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "toolbar stays unpainted",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "unknown-structure-light",
+   "name": "body token --dsw-alias-bg-layer-1 = #f8faffb8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "dynamic-leave-return-and-dispose",
+   "name": "clean baseline has no style and transparent targets",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "dynamic-leave-return-and-dispose",
+   "name": "active: one style, both targets painted",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "dynamic-leave-return-and-dispose",
+   "name": "maid attribute removed: rules fall silent instantly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "dynamic-leave-return-and-dispose",
+   "name": "maid attribute restored: bedding returns without re-apply",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "dynamic-leave-return-and-dispose",
+   "name": "dispose removes only the style node and restores baseline",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "dynamic-leave-return-and-dispose",
+   "name": "dispose leaves no box-model drift",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "re-enable-after-dispose",
+   "name": "card layout after dispose: no style, transparent table and toolbar",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "re-enable-after-dispose",
+   "name": "card row cards stay host-owned after dispose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "re-enable-after-dispose",
+   "name": "card layout after re-enable: one style, toolbar painted, table still clear",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "case": "re-enable-after-dispose",
+   "name": "single style node after re-enable",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "results": [
+  {
+   "name": "legacy-stats-light",
+   "fixture": "legacy-stats.html",
+   "theme": "light",
+   "labels": [
+    "dsh-maid-stats-bedding: stylesheet"
+   ],
+   "before": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "after": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "table": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "token": "#f8faffb8",
+   "afterStylePresent": true
+  },
+  {
+   "name": "legacy-stats-dark",
+   "fixture": "legacy-stats.html",
+   "theme": "dark",
+   "labels": [
+    "dsh-maid-stats-bedding: stylesheet"
+   ],
+   "before": {
+    "body": {
+     "maid": true,
+     "dark": true
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "after": {
+    "body": {
+     "maid": true,
+     "dark": true
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "table": {
+     "backgroundColor": "rgba(18, 31, 67, 0.9)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(18, 31, 67, 0.9)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "token": "#121f43e6",
+   "afterStylePresent": true
+  },
+  {
+   "name": "container-wide-light",
+   "fixture": "container-wide.html",
+   "theme": "light",
+   "labels": [
+    "dsh-maid-stats-bedding: stylesheet"
+   ],
+   "before": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "after": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "token": "#f8faffb8",
+   "afterStylePresent": true
+  },
+  {
+   "name": "container-wide-dark",
+   "fixture": "container-wide.html",
+   "theme": "dark",
+   "labels": [
+    "dsh-maid-stats-bedding: stylesheet"
+   ],
+   "before": {
+    "body": {
+     "maid": true,
+     "dark": true
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "after": {
+    "body": {
+     "maid": true,
+     "dark": true
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(18, 31, 67, 0.9)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(18, 31, 67, 0.9)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "token": "#121f43e6",
+   "afterStylePresent": true
+  },
+  {
+   "name": "container-card-light",
+   "fixture": "container-card.html",
+   "theme": "light",
+   "labels": [
+    "dsh-maid-stats-bedding: stylesheet"
+   ],
+   "before": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 718,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "718px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 413.546875
+     },
+     "box": {
+      "display": "block",
+      "width": "694px",
+      "height": "413.547px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 33,
+      "y": 453.203125,
+      "width": 694,
+      "height": 41.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "694px",
+      "height": "41.7969px",
+      "margin": "8px 12px 0px 12px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 108.984375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "108.984px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(235, 240, 250, 0.84)",
+     "rect": {
+      "x": 33,
+      "y": 200.375,
+      "width": 694,
+      "height": 91.1875
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "91.1875px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "6px 12px 8px 14px",
+      "border": "0px 0px 1px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 33,
+      "y": 374.953125,
+      "width": 694,
+      "height": 59.59375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "59.5938px",
+      "margin": "8px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "after": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 718,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "718px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 413.546875
+     },
+     "box": {
+      "display": "block",
+      "width": "694px",
+      "height": "413.547px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 33,
+      "y": 453.203125,
+      "width": 694,
+      "height": 41.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "694px",
+      "height": "41.7969px",
+      "margin": "8px 12px 0px 12px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 108.984375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "108.984px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(235, 240, 250, 0.84)",
+     "rect": {
+      "x": 33,
+      "y": 200.375,
+      "width": 694,
+      "height": 91.1875
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "91.1875px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "6px 12px 8px 14px",
+      "border": "0px 0px 1px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 33,
+      "y": 374.953125,
+      "width": 694,
+      "height": 59.59375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "59.5938px",
+      "margin": "8px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "token": "#f8faffb8",
+   "afterStylePresent": true
+  },
+  {
+   "name": "container-card-dark",
+   "fixture": "container-card.html",
+   "theme": "dark",
+   "labels": [
+    "dsh-maid-stats-bedding: stylesheet"
+   ],
+   "before": {
+    "body": {
+     "maid": true,
+     "dark": true
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 718,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "718px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 413.546875
+     },
+     "box": {
+      "display": "block",
+      "width": "694px",
+      "height": "413.547px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 33,
+      "y": 453.203125,
+      "width": 694,
+      "height": 41.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "694px",
+      "height": "41.7969px",
+      "margin": "8px 12px 0px 12px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(18, 31, 67, 0.9)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 108.984375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "108.984px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(24, 40, 80, 0.92)",
+     "rect": {
+      "x": 33,
+      "y": 200.375,
+      "width": 694,
+      "height": 91.1875
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "91.1875px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "6px 12px 8px 14px",
+      "border": "0px 0px 1px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(18, 31, 67, 0.9)",
+     "rect": {
+      "x": 33,
+      "y": 374.953125,
+      "width": 694,
+      "height": 59.59375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "59.5938px",
+      "margin": "8px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "after": {
+    "body": {
+     "maid": true,
+     "dark": true
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 718,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "718px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 413.546875
+     },
+     "box": {
+      "display": "block",
+      "width": "694px",
+      "height": "413.547px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(18, 31, 67, 0.9)",
+     "rect": {
+      "x": 33,
+      "y": 453.203125,
+      "width": 694,
+      "height": 41.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "694px",
+      "height": "41.7969px",
+      "margin": "8px 12px 0px 12px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(18, 31, 67, 0.9)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 108.984375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "108.984px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(24, 40, 80, 0.92)",
+     "rect": {
+      "x": 33,
+      "y": 200.375,
+      "width": 694,
+      "height": 91.1875
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "91.1875px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "6px 12px 8px 14px",
+      "border": "0px 0px 1px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(18, 31, 67, 0.9)",
+     "rect": {
+      "x": 33,
+      "y": 374.953125,
+      "width": 694,
+      "height": 59.59375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "59.5938px",
+      "margin": "8px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "token": "#121f43e6",
+   "afterStylePresent": true
+  },
+  {
+   "name": "trajectory-light",
+   "fixture": "trajectory.html",
+   "theme": "light",
+   "labels": [
+    "dsh-maid-stats-bedding: stylesheet"
+   ],
+   "before": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 0,
+     "toolbar": 0
+    },
+    "structure": {
+     "firstChildRole": null,
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": false,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 53,
+      "y": 33,
+      "width": 1134,
+      "height": 59.59375
+     },
+     "box": {
+      "display": "table",
+      "width": "1134px",
+      "height": "59.5938px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": null,
+    "eventRow": null,
+    "totalsRow": null
+   },
+   "after": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 0,
+     "toolbar": 0
+    },
+    "structure": {
+     "firstChildRole": null,
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": false,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 53,
+      "y": 33,
+      "width": 1134,
+      "height": 59.59375
+     },
+     "box": {
+      "display": "table",
+      "width": "1134px",
+      "height": "59.5938px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": null,
+    "eventRow": null,
+    "totalsRow": null
+   },
+   "token": "#f8faffb8",
+   "afterStylePresent": true
+  },
+  {
+   "name": "no-maid-light",
+   "fixture": "no-maid.html",
+   "theme": "light",
+   "labels": [
+    "dsh-maid-stats-bedding: stylesheet"
+   ],
+   "before": {
+    "body": {
+     "maid": false,
+     "dark": false
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 0,
+     "toolbar": 0
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "after": {
+    "body": {
+     "maid": false,
+     "dark": false
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 0,
+     "toolbar": 0
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "token": "#e2e2e2",
+   "afterStylePresent": true
+  },
+  {
+   "name": "unknown-structure-light",
+   "fixture": "unknown-structure.html",
+   "theme": "light",
+   "labels": [
+    "dsh-maid-stats-bedding: stylesheet"
+   ],
+   "before": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 0,
+     "toolbar": 0
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": false,
+     "toolbarIsLastDiv": false
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 25,
+      "width": 1158,
+      "height": 30.796875
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "30.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 25.5,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": null,
+    "totalsRow": null
+   },
+   "after": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 0,
+     "toolbar": 0
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": false,
+     "toolbarIsLastDiv": false
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 25,
+      "width": 1158,
+      "height": 30.796875
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "30.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 25.5,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": null,
+    "totalsRow": null
+   },
+   "token": "#f8faffb8",
+   "afterStylePresent": true
+  },
+  {
+   "name": "dynamic-leave-return-and-dispose",
+   "before": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "active": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "left": {
+    "body": {
+     "maid": false,
+     "dark": false
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 0,
+     "toolbar": 0
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "back": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "disposed": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 1198,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "1198px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 21,
+      "width": 1158,
+      "height": 174.78125
+     },
+     "box": {
+      "display": "table",
+      "width": "1158px",
+      "height": "174.781px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 461.203125,
+      "width": 1158,
+      "height": 33.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "1158px",
+      "height": "33.7969px",
+      "margin": "8px 20px 0px 20px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 50.296875,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 109.890625,
+      "width": 1158,
+      "height": 25.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "25.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 41,
+      "y": 165.484375,
+      "width": 1158,
+      "height": 29.796875
+     },
+     "box": {
+      "display": "table-row",
+      "width": "1158px",
+      "height": "29.7969px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "disposers": 0
+  },
+  {
+   "name": "re-enable-after-dispose",
+   "off": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": false,
+     "owner": null,
+     "length": 0,
+     "hasBase": false,
+     "hasContainer": false,
+     "hasTransparent": false
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 718,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "718px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 413.546875
+     },
+     "box": {
+      "display": "block",
+      "width": "694px",
+      "height": "413.547px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 33,
+      "y": 453.203125,
+      "width": 694,
+      "height": 41.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "694px",
+      "height": "41.7969px",
+      "margin": "8px 12px 0px 12px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 108.984375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "108.984px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(235, 240, 250, 0.84)",
+     "rect": {
+      "x": 33,
+      "y": 200.375,
+      "width": 694,
+      "height": 91.1875
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "91.1875px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "6px 12px 8px 14px",
+      "border": "0px 0px 1px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 33,
+      "y": 374.953125,
+      "width": 694,
+      "height": 59.59375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "59.5938px",
+      "margin": "8px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   },
+   "on": {
+    "body": {
+     "maid": true,
+     "dark": false
+    },
+    "style": {
+     "present": true,
+     "owner": "dsh-maid-stats-bedding",
+     "length": 596,
+     "hasBase": true,
+     "hasContainer": true,
+     "hasTransparent": true
+    },
+    "matches": {
+     "table": 1,
+     "toolbar": 1
+    },
+    "structure": {
+     "firstChildRole": "region",
+     "rootChildren": 2,
+     "tableIsDirectRegionChild": true,
+     "toolbarIsLastDiv": true
+    },
+    "root": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 21,
+      "y": 21,
+      "width": 718,
+      "height": 638
+     },
+     "box": {
+      "display": "flex",
+      "width": "718px",
+      "height": "638px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 164px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "stats",
+     "containerType": "inline-size"
+    },
+    "table": {
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 413.546875
+     },
+     "box": {
+      "display": "block",
+      "width": "694px",
+      "height": "413.547px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "0px 0px 0px 0px",
+      "border": "0px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "toolbar": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 33,
+      "y": 453.203125,
+      "width": 694,
+      "height": 41.796875
+     },
+     "box": {
+      "display": "flex",
+      "width": "694px",
+      "height": "41.7969px",
+      "margin": "8px 12px 0px 12px",
+      "padding": "8px 0px 8px 0px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "rowCard": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 33,
+      "y": 21,
+      "width": 694,
+      "height": 108.984375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "108.984px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "eventRow": {
+     "backgroundColor": "rgba(235, 240, 250, 0.84)",
+     "rect": {
+      "x": 33,
+      "y": 200.375,
+      "width": 694,
+      "height": 91.1875
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "91.1875px",
+      "margin": "0px 0px 0px 0px",
+      "padding": "6px 12px 8px 14px",
+      "border": "0px 0px 1px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    },
+    "totalsRow": {
+     "backgroundColor": "rgba(248, 250, 255, 0.72)",
+     "rect": {
+      "x": 33,
+      "y": 374.953125,
+      "width": 694,
+      "height": 59.59375
+     },
+     "box": {
+      "display": "grid",
+      "width": "694px",
+      "height": "59.5938px",
+      "margin": "8px 0px 0px 0px",
+      "padding": "10px 12px 10px 12px",
+      "border": "1px 0px 0px 0px",
+      "boxSizing": "border-box"
+     },
+     "containerName": "none",
+     "containerType": "normal"
+    }
+   }
+  }
+ ]
+}

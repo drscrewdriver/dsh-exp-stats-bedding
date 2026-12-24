@@ -1,0 +1,57 @@
+{
+  "name": "dsh-maid-stats-bedding",
+  "version": "0.1.0",
+  "description": "Short-lived companion patch for the maid-atelier theme: paints the --dsw-alias-bg-layer-1 bedding behind the built-in experimental stats table and footer toolbar, and withdraws the table slab when the container-query card layout already owns row surfaces. Drop it once the host or theme owns the stats surface.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./entry.js",
+  "exports": {
+    ".": "./entry.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "entry.js",
+    "client.js",
+    "cordis.patch.yml",
+    "LICENSE",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "docs/LIFECYCLE.md",
+    "docs/VALIDATION.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "dsh": ">=0.2.2-alpha.2 <0.5.0-0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "theme",
+    "maid-atelier",
+    "stats"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drscrewdriver/dsh-maid-stats-bedding.git"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public",
+    "tag": "latest"
+  }
+}

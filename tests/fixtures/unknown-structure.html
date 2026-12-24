@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>unknown-structure — drifted stats DOM, fail-safe expected</title>
+  <link rel="stylesheet" href="./baseline.css">
+</head>
+<body data-dsh-maid-atelier>
+  <!-- Unknown future variant: overlay's first child is still role=region, but the table is wrapped
+       one level deeper and the footer is a <footer>, not a direct div:last-child. -->
+  <div class="app-frame frame-wide">
+    <div class="root era-b" data-conversation-composer-overlay="">
+      <div class="scroll" role="region" aria-label="Statistics" tabindex="0">
+        <div class="unknown-wrapper">
+          <table class="table" aria-label="Statistics">
+            <tbody>
+              <tr class="turnRow" data-turn="1"><td class="turnCell">Turn 1</td><td class="turnMetric">Future layout</td><td class="turnMetric">—</td><td class="turnMetric">1.0s</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <footer class="toolbar"><span class="pill">Controls moved into a footer</span></footer>
+    </div>
+  </div>
+</body>
+</html>

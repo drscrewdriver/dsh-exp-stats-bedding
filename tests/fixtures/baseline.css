@@ -1,0 +1,68 @@
+/* Deterministic baseline for the stats fixtures.
+   It mirrors the published DOM/CSS contract of @deepseek-ai/dsh-experimental-client-ui-stats
+   (Era A: 0.2.2-alpha.2..0.2.3-alpha.3, Era B: 0.2.3-alpha.4..0.4.0-alpha.1) and the token
+   values the maid-atelier 0.3.0-rc.2 client sets on the body. These fixtures are NOT the
+   shipped bundle; they are a stable stand-in so the real client.js stylesheet can be asserted
+   in Chromium without the host. Class names are the readable source names, not build hashes. */
+
+:root { --dsw-alias-bg-layer-1: #e2e2e2; --dsw-alias-bg-layer-2: #d0d0d0; --dsw-alias-border-l1: #999; --dsw-alias-border-l2: #aaa; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font: 12px/1.4 system-ui, sans-serif; color: #172347; background: #dfe8f6; min-height: 100vh; padding: 20px; }
+
+/* maid-atelier tokens: light and dark, copied verbatim from lib/client.js. */
+body[data-dsh-maid-atelier] { --dsw-alias-bg-layer-1: #f8faffb8; --dsw-alias-bg-layer-2: #ebf0fad6; --dsw-alias-border-l1: #475b912e; --dsw-alias-border-l2: #475b9140; background-color: #dce6f5; color: #172347; }
+body[data-dsh-maid-atelier][data-ds-dark-theme] { --dsw-alias-bg-layer-1: #121f43e6; --dsw-alias-bg-layer-2: #182850eb; --dsw-alias-border-l1: #97a9d833; --dsw-alias-border-l2: #97a9d84d; background-color: #080f27; color: #e7edf8; }
+
+/* Host stage: a fixed-width pane so the fixture itself decides the stats container width. */
+.app-frame { height: 640px; border-radius: 12px; overflow: hidden; border: 1px solid #8ea5da44; }
+.frame-wide { width: 1200px; }
+.frame-card { width: 720px; }
+.frame-legacy { width: 1200px; }
+
+/* Built-in stats view: root paints NO background, only lays out and declares the container. */
+.root { isolation: isolate; display: flex; flex-direction: column; box-sizing: border-box; height: 100%; min-height: 0; padding-bottom: 164px; overflow: hidden; color: inherit; }
+.root.era-b { container: stats / inline-size; }
+.scroll { position: relative; box-sizing: border-box; flex: 1; height: 100%; min-height: 0; overflow-y: auto; padding: 0 20px 16px; }
+/* Built-in table: NO background. Sticky header cells own layer-1 on their own. */
+.table { width: 100%; table-layout: fixed; border-collapse: collapse; border-spacing: 0; font: inherit; font-variant-numeric: tabular-nums; }
+.thLeft, .th { position: sticky; top: 0; z-index: 1; text-align: left; padding: 6px 8px; font-weight: 600; color: var(--dsw-alias-label-secondary, #526aa8); background: var(--dsw-alias-bg-layer-1); background-clip: padding-box; }
+.turnCell, .turnMetric, .turnDid, .promptCellTurn { padding: 6px 8px; border-top: 0.5px solid var(--dsw-alias-border-l2); border-bottom: 0.5px solid var(--dsw-alias-border-l1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.turnCell { font-weight: 600; }
+.totalsRow td { border-top: 0.5px solid var(--dsw-alias-border-l2); background: var(--dsw-alias-bg-layer-1); font-weight: 600; padding: 6px 8px; }
+.compactionRow td, .eventRow td { border-bottom: 0.5px solid var(--dsw-alias-border-l1); background: var(--dsw-alias-bg-layer-2); padding: 4px 8px; }
+/* Built-in footer toolbar: NO background of its own. */
+.toolbar { display: flex; align-items: center; gap: 8px; margin: 8px 20px 0; padding: 8px 0; border-top: 0.5px solid var(--dsw-alias-border-l1); font: inherit; }
+.controls { margin-left: auto; display: flex; align-items: center; gap: 8px; row-gap: 6px; flex-wrap: wrap; }
+.control { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.optionsToggle { display: none; }
+button.pill { font: inherit; color: inherit; background: var(--dsw-alias-bg-layer-2); border: 0.5px solid var(--dsw-alias-border-l1); border-radius: 6px; padding: 3px 8px; }
+.switch { display: inline-block; width: 24px; height: 14px; border-radius: 7px; background: var(--dsw-alias-bg-layer-2); border: 0.5px solid var(--dsw-alias-border-l1); }
+
+/* Era B card layout: the built-in @container stats query (<1024px) turns rows into cards. */
+@container stats (max-width: 1023px) {
+  .root.era-b .scroll { padding: 0 12px 16px; }
+  .root.era-b .table, .root.era-b .table thead, .root.era-b .table tbody, .root.era-b .table tfoot, .root.era-b .table tr, .root.era-b .table td { display: block; }
+  .root.era-b .table { width: auto; }
+  .root.era-b .table colgroup, .root.era-b .table thead { display: none; }
+  .root.era-b .table tr { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; column-gap: 8px; row-gap: 5px; }
+  .root.era-b .table tr > td { min-width: 0; height: auto; padding: 0; border: 0; background: none; box-shadow: none; overflow: visible; text-overflow: clip; white-space: normal; }
+  .root.era-b .table tr > td[data-column] { display: flex; flex-direction: column; gap: 1px; grid-column: span 3; }
+  .root.era-b .table tr > .turnCell, .root.era-b .table tr > .turnDid, .root.era-b .table tr > .promptCellTurn, .root.era-b .table tr > .stepDid, .root.era-b .table tr > .totalsLabel { grid-column: 1 / -1; }
+  /* Turn card carries its own layer-1; event notices carry layer-2; totals is a final layer-1 card. */
+  .root.era-b .table tr.turnRow { padding: 10px 12px; row-gap: 4px; border-top: 0.5px solid var(--dsw-alias-border-l2); background: var(--dsw-alias-bg-layer-1); }
+  .root.era-b .table tr.stepRow { padding: 7px 12px 8px 14px; row-gap: 4px; box-shadow: inset 2px 0 0 var(--dsw-alias-border-l1); border-bottom: 0.5px solid var(--dsw-alias-border-l1); }
+  .root.era-b .table tr.eventRow { padding: 6px 12px 8px 14px; row-gap: 3px; background: var(--dsw-alias-bg-layer-2); border-bottom: 0.5px solid var(--dsw-alias-border-l1); }
+  .root.era-b .table tr.eventRow > td { background: none; border: 0; }
+  .root.era-b .table tr.totalsRow { margin-top: 8px; padding: 10px 12px; border-top: 0.5px solid var(--dsw-alias-border-l2); background: var(--dsw-alias-bg-layer-1); }
+  .root.era-b .toolbar { flex-wrap: wrap; margin: 8px 12px 0; column-gap: 8px; row-gap: 6px; }
+  .root.era-b .optionsToggle { display: inline-flex; align-items: center; gap: 2px; }
+  .root.era-b .controls { display: none; }
+}
+
+/* Adjacent trajectory-like table, deliberately NOT a stats root. Baseline transparent. */
+.trajectory-pane { padding: 12px; }
+.trajectory-pane table { width: 100%; border-collapse: collapse; }
+.trajectory-pane td { padding: 6px 8px; border-bottom: 0.5px solid var(--dsw-alias-border-l1); }
+/* Unknown future structure: same look, intentionally broken semantics for the patch. */
+.unknown-wrapper { padding: 4px 0; }
