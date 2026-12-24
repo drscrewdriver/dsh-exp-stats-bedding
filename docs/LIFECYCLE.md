@@ -86,7 +86,7 @@ The other 17 releases were **not** run on their own hosts. Their sources were au
 
 1. Read-only check the installed `.table` / `.toolbar` CSS for an owned `background`, or the new maid bundle for stats-root rules.
 2. Disable or uninstall the patch and restart/refresh.
-3. Expect `#dsh-maid-stats-bedding-style` to be gone and the stats surface to return to its unstyled state (or the host's own).
+3. Expect `#dsh-exp-stats-bedding-style` to be gone and the stats surface to return to its unstyled state (or the host's own).
 
 ## 7. Reproducing the audit
 

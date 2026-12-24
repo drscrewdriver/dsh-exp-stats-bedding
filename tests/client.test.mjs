@@ -1,4 +1,4 @@
-// Unit tests for dsh-maid-stats-bedding: real client.js loaded through a fake
+// Unit tests for dsh-exp-stats-bedding: real client.js loaded through a fake
 // window.__ModuleLoader__, a minimal fake document and a fake effect scope.
 import test from 'node:test'
 import assert from 'node:assert/strict'
@@ -8,9 +8,9 @@ import vm from 'node:vm'
 const root = new URL('../', import.meta.url)
 const read = (rel) => readFileSync(new URL(rel, root), 'utf8')
 const PKG = JSON.parse(read('package.json'))
-const NAME = 'dsh-maid-stats-bedding'
+const NAME = 'dsh-exp-stats-bedding'
 const STYLE_ID = NAME + '-style'
-const OWNER_ATTR = 'data-dsh-maid-stats-bedding'
+const OWNER_ATTR = 'data-dsh-exp-stats-bedding'
 const ROOT = 'body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="region"]:first-child)'
 const TABLE = ROOT + ' > [role="region"] > table'
 const TOOLBAR = ROOT + ' > div:last-child'
@@ -109,7 +109,7 @@ test('manifest, host entry and loader registration share one package identity', 
   }
 
   const patch = read('cordis.patch.yml')
-  assert.match(patch, /^- insert:\n    - id: dsh-maid-stats-bedding\n      name: dsh-maid-stats-bedding\n/m)
+  assert.match(patch, /^- insert:\n    - id: dsh-exp-stats-bedding\n      name: dsh-exp-stats-bedding\n/m)
 
   const host = await import(new URL('entry.js', root).href)
   assert.equal(host.name, NAME)

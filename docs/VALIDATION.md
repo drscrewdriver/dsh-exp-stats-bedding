@@ -23,7 +23,7 @@ Installed stats sources extracted read-only to a scratch directory (outside the 
 ## 2. Unit tests
 
 ```console
-cd mine-dsh-plugins/dsh-maid-stats-bedding
+cd mine-dsh-plugins/dsh-exp-stats-bedding
 node --test tests/*.test.mjs
 ```
 
@@ -53,7 +53,7 @@ The script finds the installed Chromium (Chrome or Edge; override with `--chrome
 
 Additional per-case assertions that passed:
 
-- The `<style>` node appears only after `apply` with id `dsh-maid-stats-bedding-style` and owner attribute `data-dsh-maid-stats-bedding`; the real stylesheet is 596 characters and contains the base rule, the `@container stats (max-width: 1023px)` branch and the transparent declaration.
+- The `<style>` node appears only after `apply` with id `dsh-exp-stats-bedding-style` and owner attribute `data-dsh-exp-stats-bedding`; the real stylesheet is 596 characters and contains the base rule, the `@container stats (max-width: 1023px)` branch and the transparent declaration.
 - The card layout keeps the host row surfaces intact: in light mode `.turnRow` and `.totalsRow` stay `rgba(248, 250, 255, 0.72)` and `.eventRow` stays `rgba(235, 240, 250, 0.84)`; in dark mode `rgba(18, 31, 67, 0.9)` and `rgba(24, 40, 80, 0.92)`. These are identical before and after injection.
 - Outside card layout `.turnRow`, `.eventRow` and `.totalsRow` stay transparent, exactly as before.
 - Geometry and box model (`rect`, `display`, `width`, `height`, `margin`, `padding`, border widths, `box-sizing`) of root, table and toolbar are byte-identical before and after in every case; root's background is unchanged.

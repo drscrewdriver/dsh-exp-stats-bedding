@@ -1,5 +1,5 @@
 {
-  "name": "dsh-maid-stats-bedding",
+  "name": "dsh-exp-stats-bedding",
   "version": "0.1.0",
   "description": "Short-lived companion patch for the maid-atelier theme: paints the --dsw-alias-bg-layer-1 bedding behind the built-in experimental stats table and footer toolbar, and withdraws the table slab when the container-query card layout already owns row surfaces. Drop it once the host or theme owns the stats surface.",
   "type": "module",
@@ -47,7 +47,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/drscrewdriver/dsh-maid-stats-bedding.git"
+    "url": "git+https://github.com/drscrewdriver/dsh-exp-stats-bedding.git"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org",

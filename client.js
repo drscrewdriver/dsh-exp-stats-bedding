@@ -1,4 +1,4 @@
-// dsh-maid-stats-bedding — browser half (client module-loader bundle).
+// dsh-exp-stats-bedding — browser half (client module-loader bundle).
 // Hand-written on purpose: no build step, no runtime dependency.
 //
 // One job: give the built-in experimental stats view a background owned by
@@ -10,16 +10,16 @@
 // Everything is scoped to body[data-dsh-maid-atelier]; the theme removes that
 // attribute on dispose, so the rules fall silent without any listener here.
 window.__ModuleLoader__.load({
-  id: 'dsh-maid-stats-bedding',
+  id: 'dsh-exp-stats-bedding',
   factory: function () {
     'use strict';
     var module = { exports: {} };
     var exports = module.exports;
 
     // Package name, loader id and cordis patch id are the same string.
-    var name = 'dsh-maid-stats-bedding';
-    var STYLE_ID = 'dsh-maid-stats-bedding-style';
-    var OWNER_ATTR = 'data-dsh-maid-stats-bedding';
+    var name = 'dsh-exp-stats-bedding';
+    var STYLE_ID = 'dsh-exp-stats-bedding-style';
+    var OWNER_ATTR = 'data-dsh-exp-stats-bedding';
 
     // Semantic stats root: an overlay container whose FIRST child is the
     // scroll region. The trajectory view shares the overlay attribute but its
@@ -36,7 +36,7 @@ window.__ModuleLoader__.load({
     // layer-1 on the table again would double-tint the translucent cards, so
     // the table goes transparent there and the toolbar keeps its bedding.
     var CSS = [
-      '/* dsh-maid-stats-bedding: theme-owned bedding for the built-in stats view. */',
+      '/* dsh-exp-stats-bedding: theme-owned bedding for the built-in stats view. */',
       TABLE + ',',
       TOOLBAR + ' {',
       '  background: var(--dsw-alias-bg-layer-1) !important;',

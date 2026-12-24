@@ -1,10 +1,12 @@
 # Changelog
 
-All notable changes to `dsh-maid-stats-bedding` are recorded here. Format loosely follows Keep a Changelog; versions follow SemVer.
+All notable changes to `dsh-exp-stats-bedding` are recorded here. Format loosely follows Keep a Changelog; versions follow SemVer.
 
 ## [Unreleased]
 
-Nothing yet.
+### Changed
+
+- Renamed the package, plugin id, stylesheet id, owner attribute, tests, docs and repository links from `dsh-maid-stats-bedding` to `dsh-exp-stats-bedding`.
 
 ## [0.1.0] - 2026-12-24
 
@@ -12,12 +14,12 @@ First release. Short-lived companion patch for the `maid-atelier` theme's built-
 
 ### Added
 
-- Client half `client.js` registering `dsh-maid-stats-bedding` through `window.__ModuleLoader__.load`, exporting `name` and `apply(ctx)`.
-- One stylesheet (`#dsh-maid-stats-bedding-style`, owner attribute `data-dsh-maid-stats-bedding`) with:
+- Client half `client.js` registering `dsh-exp-stats-bedding` through `window.__ModuleLoader__.load`, exporting `name` and `apply(ctx)`.
+- One stylesheet (`#dsh-exp-stats-bedding-style`, owner attribute `data-dsh-exp-stats-bedding`) with:
   - a base rule that gives the stats table and footer toolbar `background: var(--dsw-alias-bg-layer-1) !important`, scoped to `body[data-dsh-maid-atelier]` and keyed on `[data-conversation-composer-overlay]:has(> [role="region"]:first-child)`;
   - an `@container stats (max-width: 1023px)` branch that makes the table transparent in the card layout while the toolbar keeps its bedding.
-- `apply(ctx)` mounts the stylesheet through `ctx.effect(install, 'dsh-maid-stats-bedding: stylesheet')`, falls back to a direct install when `ctx.effect` is absent, is idempotent across repeated applies, refuses to adopt a foreign node on the same id, and only removes a node whose content is still its own verbatim.
-- Host half `entry.js` (`name` + empty `apply`) and `cordis.patch.yml` (`insert` row `dsh-maid-stats-bedding`).
+- `apply(ctx)` mounts the stylesheet through `ctx.effect(install, 'dsh-exp-stats-bedding: stylesheet')`, falls back to a direct install when `ctx.effect` is absent, is idempotent across repeated applies, refuses to adopt a foreign node on the same id, and only removes a node whose content is still its own verbatim.
+- Host half `entry.js` (`name` + empty `apply`) and `cordis.patch.yml` (`insert` row `dsh-exp-stats-bedding`).
 - Unit suite `tests/client.test.mjs` (Node test runner, real `client.js` in a `vm` sandbox).
 - Deterministic fixtures `legacy-stats`, `container-wide`, `container-card`, `trajectory`, `no-maid`, `unknown-structure` plus `baseline.css` mirroring the shipped stats contract and the maid-atelier token values.
 - Dependency-free Chromium computed-style matrix `tests/browser-matrix.mjs` with screenshots and raw JSON evidence.

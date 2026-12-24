@@ -1,4 +1,4 @@
-# dsh-maid-stats-bedding
+# dsh-exp-stats-bedding
 
 **`maid-atelier` 主题的短期伴随补丁。** 只做一件事：给内置实验统计页（表格 + 底部工具栏）铺上主题自己的玻璃衬底——主题把页面表面压成透明后，这两处没有背景，统计文字直接浮在宫殿背景图上。它是可随时丢弃的补丁：宿主或主题自己接管统计页衬底后立即退役。
 
@@ -52,14 +52,14 @@ body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="re
 
 ## 安装
 
-已发布到 npm：`dsh-maid-stats-bedding`（源 `https://registry.npmjs.org`）。只面向当前 desktop profile。
+已发布到 npm：`dsh-exp-stats-bedding`（源 `https://registry.npmjs.org`）。只面向当前 desktop profile。
 
-1. **先试标准入口**：`dsh plugin --profile desktop add dsh-maid-stats-bedding` 或插件管理页。若被桌面独占守卫拒绝（历史上有过），走下面的手工步骤。
+1. **先试标准入口**：`dsh plugin --profile desktop add dsh-exp-stats-bedding` 或插件管理页。若被桌面独占守卫拒绝（历史上有过），走下面的手工步骤。
 2. **手工（profile 级）**：
    - 带时间戳备份 profile 的 `package.json` 与锁文件。
-   - 把 tarball 放进 `<profile>/vendor/`（取自 npm：`npm pack dsh-maid-stats-bedding@0.1.0 --registry=https://registry.npmjs.org`）。
-   - 在 `dependencies` 加 `"dsh-maid-stats-bedding": "file:./vendor/dsh-maid-stats-bedding-0.1.0.tgz"`。
-   - 在 `dsh.profile.bundles` 追加 `"dsh-maid-stats-bedding"`。
+   - 把 tarball 放进 `<profile>/vendor/`（取自 npm：`npm pack dsh-exp-stats-bedding@0.1.0 --registry=https://registry.npmjs.org`）。
+   - 在 `dependencies` 加 `"dsh-exp-stats-bedding": "file:./vendor/dsh-exp-stats-bedding-0.1.0.tgz"`。
+   - 在 `dsh.profile.bundles` 追加 `"dsh-exp-stats-bedding"`。
    - 在 profile 目录执行 `pnpm install`，然后完全重启桌面宿主并强制刷新窗口。
 
 安装目录（`resources/app.asar`）、内置统计包与主题包都不会被修改。
@@ -68,7 +68,7 @@ body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="re
 
 ## 禁用与卸载
 
-- **禁用**：从 `dsh.profile.bundles` 移除 `dsh-maid-stats-bedding`（或在 profile patch 中禁用该行），重启/刷新后样式节点消失，统计表与工具栏恢复透明。
+- **禁用**：从 `dsh.profile.bundles` 移除 `dsh-exp-stats-bedding`（或在 profile patch 中禁用该行），重启/刷新后样式节点消失，统计表与工具栏恢复透明。
 - **卸载**：删掉依赖行与 `vendor` 里的 tarball，`pnpm install`，重启。插件不拥有包外文件或存储，无残留。
 
 ## 何时退役
@@ -77,7 +77,7 @@ body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="re
 - `maid-atelier` 或其继任主题自己绘制了统计页表面；
 - 你不再使用该主题。
 
-第一动作都是：只读核对已装统计样式的 `.table` / `.toolbar`（或主题包）是否已自带背景，然后停用/卸载并确认 `#dsh-maid-stats-bedding-style` 不存在。不要把本补丁做成通用主题产品。
+第一动作都是：只读核对已装统计样式的 `.table` / `.toolbar`（或主题包）是否已自带背景，然后停用/卸载并确认 `#dsh-exp-stats-bedding-style` 不存在。不要把本补丁做成通用主题产品。
 
 ## 仓库结构
 
@@ -85,7 +85,7 @@ body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="re
 |---|---|
 | `package.json` | 清单：`dsh.bundle.patch`、`dsh.client.platform: web`、`engines.dsh`、`files` 白名单 |
 | `entry.js` | 宿主半：`name` + 空 `apply` |
-| `cordis.patch.yml` | bundle patch：一行 `insert`，id/name 为 `dsh-maid-stats-bedding` |
+| `cordis.patch.yml` | bundle patch：一行 `insert`，id/name 为 `dsh-exp-stats-bedding` |
 | `client.js` | 浏览器半：`__ModuleLoader__.load`、样式表、幂等安装且只清理自有节点的 `apply(ctx)` |
 | `tests/client.test.mjs` | 单测（假 loader/document/ctx 加载真实 `client.js`） |
 | `tests/fixtures/` | 确定性 DOM/CSS 夹具：`legacy-stats`、`container-wide`、`container-card`、`trajectory`、`no-maid`、`unknown-structure` |

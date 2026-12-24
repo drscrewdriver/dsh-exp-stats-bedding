@@ -1,11 +1,11 @@
-# dsh-maid-stats-bedding bundle patch
+# dsh-exp-stats-bedding bundle patch
 #
 # A pure insertion: one row whose id no shipped entry uses. No shipped row is
 # disabled, renamed or reconfigured. Every behaviour is in the browser half
 # (client.js); entry.js is an empty host entry.
 #
 # Manual install into a profile: add this package to dependencies, append
-# "dsh-maid-stats-bedding" to dsh.profile.bundles, install, then restart the host.
+# "dsh-exp-stats-bedding" to dsh.profile.bundles, install, then restart the host.
 - insert:
-    - id: dsh-maid-stats-bedding
-      name: dsh-maid-stats-bedding
+    - id: dsh-exp-stats-bedding
+      name: dsh-exp-stats-bedding

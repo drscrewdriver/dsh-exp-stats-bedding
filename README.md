@@ -1,4 +1,4 @@
-# dsh-maid-stats-bedding
+# dsh-exp-stats-bedding
 
 **A short-lived companion patch for the `maid-atelier` theme.** It does one thing: it paints the theme's own glass bedding behind the built-in experimental Statistics view (table + footer toolbar), which the theme otherwise leaves transparent over the background artwork. Disposable by design — delete it as soon as the host or the theme owns that surface.
 
@@ -52,14 +52,14 @@ The stats component has 18 real published releases (`0.0.0-stage` is a placehold
 
 ## Install
 
-Published on npm as `dsh-maid-stats-bedding` (registry `https://registry.npmjs.org`). It is meant for the current desktop profile only.
+Published on npm as `dsh-exp-stats-bedding` (registry `https://registry.npmjs.org`). It is meant for the current desktop profile only.
 
-1. **Try the standard entry first** — `dsh plugin --profile desktop add dsh-maid-stats-bedding` or the Plugins page. If the desktop's exclusive lock refuses it (this has happened before), use the manual recipe below.
+1. **Try the standard entry first** — `dsh plugin --profile desktop add dsh-exp-stats-bedding` or the Plugins page. If the desktop's exclusive lock refuses it (this has happened before), use the manual recipe below.
 2. **Manual, profile-level:**
    - Back up the profile's `package.json` and lock file with a timestamped suffix.
-   - Put the tarball in `<profile>/vendor/` (for npm: `npm pack dsh-maid-stats-bedding@0.1.0 --registry=https://registry.npmjs.org`).
-   - Add `"dsh-maid-stats-bedding": "file:./vendor/dsh-maid-stats-bedding-0.1.0.tgz"` to `dependencies`.
-   - Append `"dsh-maid-stats-bedding"` to `dsh.profile.bundles`.
+   - Put the tarball in `<profile>/vendor/` (for npm: `npm pack dsh-exp-stats-bedding@0.1.0 --registry=https://registry.npmjs.org`).
+   - Add `"dsh-exp-stats-bedding": "file:./vendor/dsh-exp-stats-bedding-0.1.0.tgz"` to `dependencies`.
+   - Append `"dsh-exp-stats-bedding"` to `dsh.profile.bundles`.
    - Run `pnpm install` inside the profile, then fully restart the desktop host and force-reload the window.
 
 The installation directory (`resources/app.asar`), the built-in stats package and the theme package are never modified.
@@ -68,7 +68,7 @@ The installation directory (`resources/app.asar`), the built-in stats package an
 
 ## Disable and uninstall
 
-- **Disable**: remove the `dsh-maid-stats-bedding` row from `dsh.profile.bundles`, or set its profile patch row to disabled, then restart/refresh. The style node is gone and the stats table and toolbar are transparent again.
+- **Disable**: remove the `dsh-exp-stats-bedding` row from `dsh.profile.bundles`, or set its profile patch row to disabled, then restart/refresh. The style node is gone and the stats table and toolbar are transparent again.
 - **Uninstall**: delete the dependency line and the `vendor` tarball, run `pnpm install`, restart. Nothing else is left behind; the plugin owns no files outside its own package and no storage.
 
 ## Retire me when
@@ -77,7 +77,7 @@ The installation directory (`resources/app.asar`), the built-in stats package an
 - `maid-atelier` or a successor paints the stats surface itself, or
 - you stop using the theme.
 
-First action in each case: read-only inspect the installed stats CSS (or theme bundle) for an owned background, then disable/uninstall and confirm `#dsh-maid-stats-bedding-style` is absent. Do not keep the patch as a general theming product.
+First action in each case: read-only inspect the installed stats CSS (or theme bundle) for an owned background, then disable/uninstall and confirm `#dsh-exp-stats-bedding-style` is absent. Do not keep the patch as a general theming product.
 
 ## Repository layout
 
@@ -85,7 +85,7 @@ First action in each case: read-only inspect the installed stats CSS (or theme b
 |---|---|
 | `package.json` | manifest; `dsh.bundle.patch`, `dsh.client.platform: web`, `engines.dsh`, `files` whitelist |
 | `entry.js` | host half: `name` + empty `apply` |
-| `cordis.patch.yml` | bundle patch: one `insert` row with id/name `dsh-maid-stats-bedding` |
+| `cordis.patch.yml` | bundle patch: one `insert` row with id/name `dsh-exp-stats-bedding` |
 | `client.js` | browser half: `__ModuleLoader__.load`, the stylesheet, `apply(ctx)` with idempotent install and owned cleanup |
 | `tests/client.test.mjs` | unit tests (fake loader/document/ctx, real `client.js`) |
 | `tests/fixtures/` | deterministic DOM/CSS fixtures: `legacy-stats`, `container-wide`, `container-card`, `trajectory`, `no-maid`, `unknown-structure` |

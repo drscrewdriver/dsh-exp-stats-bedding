@@ -10,7 +10,7 @@
    "case": "legacy-stats-light",
    "name": "effect label",
    "pass": true,
-   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+   "detail": "[\"dsh-exp-stats-bedding: stylesheet\"]"
   },
   {
    "case": "legacy-stats-light",
@@ -136,7 +136,7 @@
    "case": "legacy-stats-dark",
    "name": "effect label",
    "pass": true,
-   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+   "detail": "[\"dsh-exp-stats-bedding: stylesheet\"]"
   },
   {
    "case": "legacy-stats-dark",
@@ -268,7 +268,7 @@
    "case": "container-wide-light",
    "name": "effect label",
    "pass": true,
-   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+   "detail": "[\"dsh-exp-stats-bedding: stylesheet\"]"
   },
   {
    "case": "container-wide-light",
@@ -400,7 +400,7 @@
    "case": "container-wide-dark",
    "name": "effect label",
    "pass": true,
-   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+   "detail": "[\"dsh-exp-stats-bedding: stylesheet\"]"
   },
   {
    "case": "container-wide-dark",
@@ -538,7 +538,7 @@
    "case": "container-card-light",
    "name": "effect label",
    "pass": true,
-   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+   "detail": "[\"dsh-exp-stats-bedding: stylesheet\"]"
   },
   {
    "case": "container-card-light",
@@ -688,7 +688,7 @@
    "case": "container-card-dark",
    "name": "effect label",
    "pass": true,
-   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+   "detail": "[\"dsh-exp-stats-bedding: stylesheet\"]"
   },
   {
    "case": "container-card-dark",
@@ -844,7 +844,7 @@
    "case": "trajectory-light",
    "name": "effect label",
    "pass": true,
-   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+   "detail": "[\"dsh-exp-stats-bedding: stylesheet\"]"
   },
   {
    "case": "trajectory-light",
@@ -928,7 +928,7 @@
    "case": "no-maid-light",
    "name": "effect label",
    "pass": true,
-   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+   "detail": "[\"dsh-exp-stats-bedding: stylesheet\"]"
   },
   {
    "case": "no-maid-light",
@@ -1006,7 +1006,7 @@
    "case": "unknown-structure-light",
    "name": "effect label",
    "pass": true,
-   "detail": "[\"dsh-maid-stats-bedding: stylesheet\"]"
+   "detail": "[\"dsh-exp-stats-bedding: stylesheet\"]"
   },
   {
    "case": "unknown-structure-light",
@@ -1153,7 +1153,7 @@
    "fixture": "legacy-stats.html",
    "theme": "light",
    "labels": [
-    "dsh-maid-stats-bedding: stylesheet"
+    "dsh-exp-stats-bedding: stylesheet"
    ],
    "before": {
     "body": {
@@ -1306,7 +1306,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -1451,7 +1451,7 @@
    "fixture": "legacy-stats.html",
    "theme": "dark",
    "labels": [
-    "dsh-maid-stats-bedding: stylesheet"
+    "dsh-exp-stats-bedding: stylesheet"
    ],
    "before": {
     "body": {
@@ -1604,7 +1604,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -1749,7 +1749,7 @@
    "fixture": "container-wide.html",
    "theme": "light",
    "labels": [
-    "dsh-maid-stats-bedding: stylesheet"
+    "dsh-exp-stats-bedding: stylesheet"
    ],
    "before": {
     "body": {
@@ -1902,7 +1902,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -2047,7 +2047,7 @@
    "fixture": "container-wide.html",
    "theme": "dark",
    "labels": [
-    "dsh-maid-stats-bedding: stylesheet"
+    "dsh-exp-stats-bedding: stylesheet"
    ],
    "before": {
     "body": {
@@ -2200,7 +2200,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -2345,7 +2345,7 @@
    "fixture": "container-card.html",
    "theme": "light",
    "labels": [
-    "dsh-maid-stats-bedding: stylesheet"
+    "dsh-exp-stats-bedding: stylesheet"
    ],
    "before": {
     "body": {
@@ -2498,7 +2498,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -2643,7 +2643,7 @@
    "fixture": "container-card.html",
    "theme": "dark",
    "labels": [
-    "dsh-maid-stats-bedding: stylesheet"
+    "dsh-exp-stats-bedding: stylesheet"
    ],
    "before": {
     "body": {
@@ -2796,7 +2796,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -2941,7 +2941,7 @@
    "fixture": "trajectory.html",
    "theme": "light",
    "labels": [
-    "dsh-maid-stats-bedding: stylesheet"
+    "dsh-exp-stats-bedding: stylesheet"
    ],
    "before": {
     "body": {
@@ -3037,7 +3037,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -3125,7 +3125,7 @@
    "fixture": "no-maid.html",
    "theme": "light",
    "labels": [
-    "dsh-maid-stats-bedding: stylesheet"
+    "dsh-exp-stats-bedding: stylesheet"
    ],
    "before": {
     "body": {
@@ -3278,7 +3278,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -3423,7 +3423,7 @@
    "fixture": "unknown-structure.html",
    "theme": "light",
    "labels": [
-    "dsh-maid-stats-bedding: stylesheet"
+    "dsh-exp-stats-bedding: stylesheet"
    ],
    "before": {
     "body": {
@@ -3538,7 +3538,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -3793,7 +3793,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -3937,7 +3937,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -4081,7 +4081,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,
@@ -4517,7 +4517,7 @@
     },
     "style": {
      "present": true,
-     "owner": "dsh-maid-stats-bedding",
+     "owner": "dsh-exp-stats-bedding",
      "length": 596,
      "hasBase": true,
      "hasContainer": true,

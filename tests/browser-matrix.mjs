@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Chromium computed-style matrix for dsh-maid-stats-bedding.
+// Chromium computed-style matrix for dsh-exp-stats-bedding.
 //
 // Loads each static fixture in a real headless Chromium over the DevTools
 // protocol, injects the REAL client.js through a fake __ModuleLoader__ and a
@@ -28,7 +28,7 @@ const SCOPE = 'body[data-dsh-maid-atelier]'
 const ROOT = SCOPE + ' [data-conversation-composer-overlay]:has(> [role="region"]:first-child)'
 const TABLE = ROOT + ' > [role="region"] > table'
 const TOOLBAR = ROOT + ' > div:last-child'
-const STYLE_ID = 'dsh-maid-stats-bedding-style'
+const STYLE_ID = 'dsh-exp-stats-bedding-style'
 
 const LIGHT_L1 = { rgb: [248, 250, 255], alpha: 0xb8 / 0xff }
 const LIGHT_L2 = { rgb: [235, 240, 250], alpha: 0xd6 / 0xff }
@@ -153,7 +153,7 @@ const INJECT = [
   clientCode,
   '(() => {',
   '  const host = window.__MSB_TEST__;',
-  '  if (!host.def || host.def.id !== "dsh-maid-stats-bedding") throw new Error("client did not register under the package id");',
+  '  if (!host.def || host.def.id !== "dsh-exp-stats-bedding") throw new Error("client did not register under the package id");',
   '  host.exports = host.def.factory(() => { throw new Error("no runtime require expected"); });',
   '  if (typeof host.exports.apply !== "function") throw new Error("client exports no apply");',
   '  host.apply();',
@@ -184,7 +184,7 @@ const SNAPSHOT = '(() => {' +
   '  };' +
   '  return {' +
   '    body: { maid: document.body.hasAttribute("data-dsh-maid-atelier"), dark: document.body.hasAttribute("data-ds-dark-theme") },' +
-  '    style: { present: Boolean(style), owner: style ? style.getAttribute("data-dsh-maid-stats-bedding") : null, length: style ? style.textContent.length : 0, hasBase: style ? style.textContent.includes("background: var(--dsw-alias-bg-layer-1) !important;") : false, hasContainer: style ? style.textContent.includes("@container stats (max-width: 1023px)") : false, hasTransparent: style ? style.textContent.includes("background: transparent !important;") : false },' +
+  '    style: { present: Boolean(style), owner: style ? style.getAttribute("data-dsh-exp-stats-bedding") : null, length: style ? style.textContent.length : 0, hasBase: style ? style.textContent.includes("background: var(--dsw-alias-bg-layer-1) !important;") : false, hasContainer: style ? style.textContent.includes("@container stats (max-width: 1023px)") : false, hasTransparent: style ? style.textContent.includes("background: transparent !important;") : false },' +
   '    matches: { table: document.querySelectorAll(' + JSON.stringify(TABLE) + ').length, toolbar: document.querySelectorAll(' + JSON.stringify(TOOLBAR) + ').length },' +
   '    structure: { firstChildRole: root && root.firstElementChild ? root.firstElementChild.getAttribute("role") : null, rootChildren: root ? root.children.length : 0, tableIsDirectRegionChild: Boolean(table && table.parentElement && table.parentElement.getAttribute("role") === "region"), toolbarIsLastDiv: Boolean(toolbar && toolbar.parentElement === root && toolbar.tagName === "DIV" && root.lastElementChild === toolbar) },' +
   '    root: probe(root), table: probe(table), toolbar: probe(toolbar), rowCard: probe(rowCard), eventRow: probe(eventRow), totalsRow: probe(totalsRow),' +
@@ -235,9 +235,9 @@ async function runCase(cdp, spec) {
   if (spec.screenshots) await shot(cdp, spec.name + '-after')
   results.push({ name: spec.name, fixture: spec.fixture, theme: spec.theme || 'light', labels, before, after })
 
-  check('effect label', labels.length === 1 && labels[0] === 'dsh-maid-stats-bedding: stylesheet', JSON.stringify(labels))
+  check('effect label', labels.length === 1 && labels[0] === 'dsh-exp-stats-bedding: stylesheet', JSON.stringify(labels))
   check('baseline had no plugin style', before.style.present === false)
-  check('style#id present after apply', after.style.present === true && after.style.owner === 'dsh-maid-stats-bedding')
+  check('style#id present after apply', after.style.present === true && after.style.owner === 'dsh-exp-stats-bedding')
   check('style carries both stylesheet segments', after.style.hasBase && after.style.hasContainer && after.style.hasTransparent)
   check('body attributes', after.body.maid === spec.maid && after.body.dark === (spec.theme === 'dark'), JSON.stringify(after.body))
   check('target rule matches (table)', after.matches.table === spec.matches, 'got ' + after.matches.table)
@@ -335,7 +335,7 @@ async function main() {
     check('card layout after dispose: no style, transparent table and toolbar', !off.style.present && off.table.backgroundColor === 'rgba(0, 0, 0, 0)' && off.toolbar.backgroundColor === 'rgba(0, 0, 0, 0)')
     check('card row cards stay host-owned after dispose', sameColor(off.rowCard.backgroundColor, LIGHT_L1, '').ok)
     check('card layout after re-enable: one style, toolbar painted, table still clear', on.style.present && on.matches.table === 1 && on.toolbar.backgroundColor !== 'rgba(0, 0, 0, 0)' && sameColor(on.toolbar.backgroundColor, LIGHT_L1, '').ok && sameColor(on.table.backgroundColor, CLEAR, '').ok)
-    check('single style node after re-enable', on.style.present && on.style.owner === 'dsh-maid-stats-bedding')
+    check('single style node after re-enable', on.style.present && on.style.owner === 'dsh-exp-stats-bedding')
   } finally {
     try { if (browser) { browser.ws.close(); browser.child.kill() } } catch {}
     if (browser) { try { rmSync(browser.profile, { recursive: true, force: true }) } catch {} }
