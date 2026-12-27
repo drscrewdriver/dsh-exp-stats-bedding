@@ -7,7 +7,8 @@ This page is the evidence behind the stylesheet in [`client.js`](../client.js): 
 
 | Target | Selector | Why it is stable |
 |---|---|---|
-| stats root | `[data-conversation-composer-overlay]:has(> [role="region"]:first-child)` | the stats view renders its root with that attribute and its first child is the scrolling `role="region"` |
+| stats root (0.2.2-alpha.2 .. 0.4.0-alpha.1) | `[data-conversation-composer-overlay]:has(> [role="region"]:first-child)` | the stats view rendered its root with that attribute and its first child is the scrolling `role="region"` |
+| stats root (0.4.0-alpha.2+ / rc.1) | `div:has(> [role="region"]:first-child > table)` | the overlay attribute was removed in alpha.2; the root is the `div` whose first child is the `role="region"` scrollport that directly owns the stats `<table>`. The published rc.1 bundle uses hashed classes (`OiOZ0a_root` / `_scroll` / `_toolbar`) which are never referenced |
 | table | `… > [role="region"] > table` | the table is a direct child of that region |
 | toolbar | `… > div:last-child` | the footer controls are the last direct child `div` of the root |
 | theme gate | `body[data-dsh-maid-atelier]` | maid-atelier sets it in `apply` and deletes it on dispose |

@@ -11,7 +11,9 @@ const PKG = JSON.parse(read('package.json'))
 const NAME = 'dsh-exp-stats-bedding'
 const STYLE_ID = NAME + '-style'
 const OWNER_ATTR = 'data-dsh-exp-stats-bedding'
-const ROOT = 'body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="region"]:first-child)'
+const LEGACY_ROOT = '[data-conversation-composer-overlay]:has(> [role="region"]:first-child)'
+const STRUCTURAL_ROOT = 'div:has(> [role="region"]:first-child > table)'
+const ROOT = 'body[data-dsh-maid-atelier] :is(' + LEGACY_ROOT + ', ' + STRUCTURAL_ROOT + ')'
 const TABLE = ROOT + ' > [role="region"] > table'
 const TOOLBAR = ROOT + ' > div:last-child'
 const BASE_RULE = TABLE + ',\n' + TOOLBAR + ' {\n  background: var(--dsw-alias-bg-layer-1) !important;\n}'
@@ -95,7 +97,7 @@ const styleOf = (doc) => doc.getElementById(STYLE_ID)
 
 test('manifest, host entry and loader registration share one package identity', async () => {
   assert.equal(PKG.name, NAME)
-  assert.equal(PKG.version, '0.1.0')
+  assert.equal(PKG.version, '0.1.1-rc.1')
   assert.match(PKG.description, /short-lived companion patch/i)
   assert.match(PKG.description, /maid-atelier/i)
   assert.equal(PKG.engines.dsh, '>=0.2.2-alpha.2 <0.5.0-0')
@@ -158,6 +160,13 @@ test('stylesheet is the semantic base rule plus the container card branch', () =
   // No hard-coded colours or hashed CSS-module class names: the token flips with the theme.
   assert.doesNotMatch(css, /#[0-9a-f]{3,8}\b|rgba?\(|hsla?\(/i)
   assert.doesNotMatch(css, /O9N_wq|[A-Za-z0-9]{3}_[A-Za-z0-9]+|\.[a-zA-Z][\w-]*_\w+/)
+
+  // DSH 0.4.0-alpha.2+ removed the overlay attribute from the stats root; the
+  // stylesheet keeps the legacy anchor for older hosts and adds a structural
+  // anchor that does not depend on the removed attribute or a hashed class.
+  assert.ok(css.includes(LEGACY_ROOT), 'legacy overlay anchor kept for 0.2.2..0.4.0-alpha.1')
+  assert.ok(css.includes(STRUCTURAL_ROOT), 'rc.1 structural anchor: first-child region holding the table')
+  assert.doesNotMatch(css, /OiOZ0a/, 'the rc.1 build hash must never be hard-coded')
 
   // The patch owns `background` only: no layout, spacing, border or text changes.
   const declarations = css.split('\n').filter((line) => /^\s*[a-z-]+\s*:/.test(line)).map((line) => line.trim())

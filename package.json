@@ -1,6 +1,6 @@
 {
   "name": "dsh-exp-stats-bedding",
-  "version": "0.1.0",
+  "version": "0.1.1-rc.1",
   "description": "Short-lived companion patch for the maid-atelier theme: paints the --dsw-alias-bg-layer-1 bedding behind the built-in experimental stats table and footer toolbar, and withdraws the table slab when the container-query card layout already owns row surfaces. Drop it once the host or theme owns the stats surface.",
   "type": "module",
   "license": "MIT",

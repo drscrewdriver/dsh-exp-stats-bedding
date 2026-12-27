@@ -25,7 +25,9 @@ const shotsDir = argOf('--shots')
 if (shotsDir) mkdirSync(shotsDir, { recursive: true })
 
 const SCOPE = 'body[data-dsh-maid-atelier]'
-const ROOT = SCOPE + ' [data-conversation-composer-overlay]:has(> [role="region"]:first-child)'
+const LEGACY_ROOT = '[data-conversation-composer-overlay]:has(> [role="region"]:first-child)'
+const STRUCTURAL_ROOT = 'div:has(> [role="region"]:first-child > table)'
+const ROOT = SCOPE + ' :is(' + LEGACY_ROOT + ', ' + STRUCTURAL_ROOT + ')'
 const TABLE = ROOT + ' > [role="region"] > table'
 const TOOLBAR = ROOT + ' > div:last-child'
 const STYLE_ID = 'dsh-exp-stats-bedding-style'
@@ -163,7 +165,8 @@ const INJECT = [
 
 const SNAPSHOT = '(() => {' +
   '  const q = (s) => document.querySelector(s);' +
-  '  const root = q("[data-conversation-composer-overlay]");' +
+  '  const region = q("table[aria-label]") && q("table[aria-label]").parentElement && q("table[aria-label]").parentElement.getAttribute("role") === "region" ? q("table[aria-label]").parentElement : null;' +
+  '  const root = region ? region.parentElement : (q("[data-conversation-composer-overlay]") || q(".root"));' +
   '  const table = root && root.querySelector("table");' +
   '  const toolbar = root && root.querySelector(".toolbar");' +
   '  const rowCard = root && root.querySelector(".turnRow");' +
@@ -286,6 +289,11 @@ async function main() {
       { ...base, name: 'container-wide-dark', fixture: 'container-wide.html', theme: 'dark', container: 'wide', screenshots: true, expect: { table: DARK_L1, toolbar: DARK_L1, rowCard: CLEAR, eventRow: CLEAR } },
       { ...base, name: 'container-card-light', fixture: 'container-card.html', container: 'narrow', screenshots: true, expect: { table: CLEAR, toolbar: LIGHT_L1, rowCard: LIGHT_L1, eventRow: LIGHT_L2, totalsRow: LIGHT_L1 } },
       { ...base, name: 'container-card-dark', fixture: 'container-card.html', theme: 'dark', container: 'narrow', screenshots: true, expect: { table: CLEAR, toolbar: DARK_L1, rowCard: DARK_L1, eventRow: DARK_L2, totalsRow: DARK_L1 } },
+      // DSH 0.4.0-rc.1: the root no longer carries data-conversation-composer-overlay and
+      // its classes are build-hashed (OiOZ0a_*); only the structural anchor may match.
+      { ...base, name: 'rc1-wide-light', fixture: 'rc1-wide.html', container: 'wide', screenshots: true, expect: { table: LIGHT_L1, toolbar: LIGHT_L1, rowCard: CLEAR, eventRow: CLEAR } },
+      { ...base, name: 'rc1-card-dark', fixture: 'rc1-card.html', theme: 'dark', container: 'narrow', screenshots: true, expect: { table: CLEAR, toolbar: DARK_L1, rowCard: DARK_L1, eventRow: DARK_L2, totalsRow: DARK_L1 } },
+      { ...base, name: 'rc1-trajectory-light', fixture: 'rc1-trajectory.html', matches: 0, expect: { table: CLEAR, toolbar: CLEAR } },
       { ...base, name: 'trajectory-light', fixture: 'trajectory.html', matches: 0, expect: { table: CLEAR, toolbar: CLEAR } },
       { ...base, name: 'no-maid-light', fixture: 'no-maid.html', maid: false, matches: 0, expect: { table: CLEAR, toolbar: CLEAR } },
       { ...base, name: 'unknown-structure-light', fixture: 'unknown-structure.html', matches: 0, expect: { table: CLEAR, toolbar: CLEAR } },

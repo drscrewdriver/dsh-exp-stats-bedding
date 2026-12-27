@@ -21,10 +21,18 @@ window.__ModuleLoader__.load({
     var STYLE_ID = 'dsh-exp-stats-bedding-style';
     var OWNER_ATTR = 'data-dsh-exp-stats-bedding';
 
-    // Semantic stats root: an overlay container whose FIRST child is the
-    // scroll region. The trajectory view shares the overlay attribute but its
-    // first child is not role=region, so it never matches. No hashed class.
-    var ROOT = 'body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="region"]:first-child)';
+    // Semantic stats root, two host generations, no hashed class names:
+    // - DSH 0.2.2-alpha.2 .. 0.4.0-alpha.1: an overlay container whose FIRST
+    //   child is the scroll region. The trajectory view shared the overlay
+    //   attribute but its first child is not role=region, so it never matched.
+    // - DSH 0.4.0-alpha.2+ (through rc.1): the overlay attribute is gone. The
+    //   root is the div whose first child is the role=region scrollport and
+    //   whose direct grandchild is the stats table. Trajectory and other views
+    //   do not put a role=region table scrollport under a first-child div, so
+    //   the structural anchor stays specific without a CSS-module hash.
+    var LEGACY_ROOT = '[data-conversation-composer-overlay]:has(> [role="region"]:first-child)';
+    var STRUCTURAL_ROOT = 'div:has(> [role="region"]:first-child > table)';
+    var ROOT = 'body[data-dsh-maid-atelier] :is(' + LEGACY_ROOT + ', ' + STRUCTURAL_ROOT + ')';
     var TABLE = ROOT + ' > [role="region"] > table';
     var TOOLBAR = ROOT + ' > div:last-child';
 

@@ -2,7 +2,13 @@
 
 All notable changes to `dsh-exp-stats-bedding` are recorded here. Format loosely follows Keep a Changelog; versions follow SemVer.
 
-## [Unreleased]
+## 0.1.1-rc.1 — 2026-12-27
+
+### Fixed
+
+- **DSH 0.4.0-alpha.2+ (through rc.1) stats root**: the host removed `data-conversation-composer-overlay` from the stats root and ships build-hashed CSS-module class names, so the 0.4.0-alpha.1 selector matched nothing and the bedding silently vanished. `ROOT` is now `body[data-dsh-maid-atelier] :is(<legacy overlay anchor>, div:has(> [role="region"]:first-child > table))`: the old attribute anchor is kept for 0.2.2-alpha.2 .. 0.4.0-alpha.1, and the structural anchor matches the rc.1 DOM (root div → first child `role="region"` scrollport → direct `<table>`, footer `div:last-child`) without any hashed class name. `TABLE` / `TOOLBAR` derive from `ROOT` unchanged and the card branch still clears only the table.
+- **Tests**: `tests/client.test.mjs` asserts both anchors are present and the rc.1 build hash (`OiOZ0a`) never is. `tests/browser-matrix.mjs` uses the same selectors; new fixtures `rc1-wide.html`, `rc1-card.html`, `rc1-trajectory.html` reproduce the rc.1 markup (attribute removed, hashed classes). Matrix result: 252 assertions, 252 pass (was 190).
+- **Audit scripts**: `scripts/audit-lifecycle.mjs` and `scripts/audit-lifecycle-tarball.mjs` add `regionOwnsTable` / `regionOwnsTableView` / `regionOwnsTableLib` anchors beside the overlay-attribute count, because rc.1 ships the attribute zero times.
 
 ### Changed
 

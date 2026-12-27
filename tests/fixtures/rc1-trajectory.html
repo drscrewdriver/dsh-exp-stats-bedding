@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>rc1-trajectory — DSH 0.4.0-rc.1 adjacent view that must never be painted</title>
+  <link rel="stylesheet" href="./baseline.css">
+</head>
+<body data-dsh-maid-atelier>
+  <!-- Negative fixture (rc.1): no overlay attribute at all; first child is not role=region and there is no region>table scrollport. -->
+  <div class="app-frame frame-wide">
+    <div class="root era-b OiOZ0a_root">
+      <div class="scroll OiOZ0a_scroll" data-view="trajectory">
+        <div class="trajectory-pane">
+          <table class="trajectory-table" aria-label="Trajectory">
+            <tbody>
+              <tr><td>tool call</td><td>read_file</td><td>12 ms</td></tr>
+              <tr><td>tool call</td><td>apply_patch</td><td>31 ms</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="toolbar OiOZ0a_toolbar"><span class="pill">Trajectory controls</span></div>
+    </div>
+  </div>
+</body>
+</html>

@@ -19,6 +19,11 @@ for (const dir of process.argv.slice(2)) {
     source: basename(dir), version: p.version,
     overlayAttrView: count(view, /data-conversation-composer-overlay/g),
     overlayAttrLib: count(lib, /data-conversation-composer-overlay/g),
+    // rc.1 no longer ships the overlay attribute (neither source nor bundle);
+    // the structural anchor is the role=region scrollport that owns the table.
+    regionOwnsTableView: /role="region"[\s\S]{0,900}?<table\b/.test(view) ? 1 : 0,
+    // The published bundle is minified: role:`region` … (0,jsx)(`table`, …; Allow both quote styles.
+    regionOwnsTableLib: /role:\s*[`"']region[`"'][\s\S]{0,900}?[`"']table[`"']/.test(lib) ? 1 : 0,
     regionRole: count(view, /role="region"/g), tableTag: count(view, /<table\b/g), toolbarClass: count(view, /\{css\.toolbar\}/g),
     containerCss: count(css, /container\s*:\s*stats\b/g), atContainerStats: count(css, /@container\s+stats\b/g),
     rootOwnsBg: /background\s*:/.test(blockOf('.root')), tableOwnsBg: /background\s*:/.test(blockOf('.table')), toolbarOwnsBg: /background\s*:/.test(blockOf('.toolbar')),

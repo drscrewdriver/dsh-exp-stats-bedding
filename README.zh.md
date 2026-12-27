@@ -16,18 +16,26 @@
 只写两条语义规则，并全部限定在 `body[data-dsh-maid-atelier]` 之下：
 
 ```css
+/* ROOT 同时命中两代宿主，不依赖任何哈希类名：
+   - DSH 0.2.2-alpha.2 .. 0.4.0-alpha.1：[data-conversation-composer-overlay]:has(> [role="region"]:first-child)
+   - DSH 0.4.0-alpha.2+（含 rc.1）：overlay 属性已删除；根是「第一个子元素为直接持有统计表的
+     role=region 滚动区」的 div：div:has(> [role="region"]:first-child > table)              */
 /* 基座：纯表格（Era A 全部发布）以及 Era B 的宽表 / 紧凑表 */
-body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="region"]:first-child) > [role="region"] > table,
-body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="region"]:first-child) > div:last-child {
+body[data-dsh-maid-atelier] :is(ROOT_LEGACY, ROOT_STRUCTURAL) > [role="region"] > table,
+body[data-dsh-maid-atelier] :is(ROOT_LEGACY, ROOT_STRUCTURAL) > div:last-child {
   background: var(--dsw-alias-bg-layer-1) !important;
 }
 /* 卡片布局（宿主 0.2.3-alpha.4 起，容器 < 1024px）：行卡自带 layer-1 */
 @container stats (max-width: 1023px) {
-  body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="region"]:first-child) > [role="region"] > table {
+  body[data-dsh-maid-atelier] :is(ROOT_LEGACY, ROOT_STRUCTURAL) > [role="region"] > table {
     background: transparent !important;
   }
 }
 ```
+
+（实际样式里 `ROOT_LEGACY` 写作 `[data-conversation-composer-overlay]:has(> [role="region"]:first-child)`，`ROOT_STRUCTURAL` 写作 `div:has(> [role="region"]:first-child > table)`。）
+
+- **DSH 0.4.0-alpha.2+（rc.1）**：宿主从统计根删除了 `data-conversation-composer-overlay`（`StatsView.tsx`：`<div className={css.root}>`），且 CSS Module 类名是构建哈希（已发布的 0.4.0-rc.1 包里是 `OiOZ0a_root` / `_scroll` / `_toolbar`），旧属性和字面量类名都不再是稳定锚点。结构锚只认仍然存在的 DOM 契约：根 `div` → 第一个子元素 `role="region"` 滚动区 → 直接子 `<table>`，页脚工具栏是根最后一个直接 `div`。只命中一个根。旧属性锚保留给 0.2.2-alpha.2 .. 0.4.0-alpha.1。
 
 - 只写 `background`：padding / margin / border / 颜色 / 字体 / 网格 / 断点 / 交互行为一概不动。
 - 颜色取自主题令牌而非硬编码：亮色 `#f8faffb8` → `rgba(248, 250, 255, 0.72)`；暗色（`[data-ds-dark-theme]`）`#121f43e6` → `rgba(18, 31, 67, 0.9)`。
@@ -41,7 +49,7 @@ body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="re
 ## 何时生效、何时不生效
 
 - 主题未激活（body 上没有 `data-dsh-maid-atelier`）：0 命中、零效果。
-- 统计视图未渲染：0 命中。轨迹视图虽同样使用 `data-conversation-composer-overlay`，但首子不是 `role="region"`，被排除。
+- 统计视图未渲染：0 命中。0.2.2 .. 0.4.0-alpha.1 上轨迹视图虽同样使用 `data-conversation-composer-overlay`，但首子不是 `role="region"`，被排除；rc.1 上它既无该属性也没有「`role="region"` 直接持有统计表」的滚动区，结构锚同样排除。
 - 主题卸载或本插件清理执行：body 属性消失或 `<style>` 被移除，表面立即回到原本透明状态；无 MutationObserver、无事件监听。
 - 未来未知结构：fail-safe，不命中也不误伤；不承诺自动适配未发布版本。
 - 非目标：空态 `.empty`（无 turns）、顶部「统计」页签文字、原生会话统计弹窗、composer 的 token 胶囊，以及一切非统计表面。

@@ -84,6 +84,13 @@ Each `*-before.png` / `*-after.png` pair was captured at 1400×900 with the same
 
 The screenshots come from the deterministic fixtures, not from the live desktop host.
 
+## 4b. DSH 0.4.0-rc.1 round (2026-12-27)
+
+- Source: `dsh-v0.4.0-rc.1:packages/experimental/client-ui-stats/src/client/StatsView.tsx` renders `<div className={css.root}>` (no `data-conversation-composer-overlay`); `git diff dsh-v0.4.0-alpha.1 dsh-v0.4.0-rc.1` for StatsView.tsx / stats.module.css shows the attribute removal and the flex/margin layout change only. The published tarball `@deepseek-ai/dsh-experimental-client-ui-stats@0.4.0-rc.1` (`npm pack`) ships hashed classes `OiOZ0a_root`, `OiOZ0a_scroll`, `OiOZ0a_toolbar` in `lib/client.js`.
+- `node --test tests/*.test.mjs`: **8 tests, 8 pass, 0 fail, 0 skipped**; the stylesheet test now also asserts both root anchors and the absence of `OiOZ0a`.
+- `node tests/browser-matrix.mjs --out evidence/browser-matrix.json --shots evidence/rc1-shots`: **252 assertions, 252 pass, 0 fail**. New cases: `rc1-wide-light` (table + toolbar `rgba(248, 250, 255, 0.72)`, matches 1/1, container 1198px), `rc1-card-dark` (table `rgba(0, 0, 0, 0)`, toolbar `rgba(18, 31, 67, 0.9)`, matches 1/1, container 718px), `rc1-trajectory-light` (0/0 matches, nothing painted). Both anchors are verified in the same run: legacy 0.2.2..0.4.0-alpha.1 fixtures still match via the overlay attribute; rc.1 fixtures match only via the structural anchor (their overlay-attribute count is 0).
+- These are deterministic fixtures derived from the rc.1 tarball markup, **not** a live rc.1 host run. Live rc.1 install/GUI screenshots remain PENDING.
+
 ## 5. Not verified in this round
 
 - Installation into the live desktop profile, full host restart, plugin manager visibility, and real-GUI screenshots of the built-in stats page were **not** performed: they would modify the user's active profile and restart the host running this session. The package ships with the manual install recipe only.

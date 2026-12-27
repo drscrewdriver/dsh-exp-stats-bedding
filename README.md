@@ -16,18 +16,27 @@
 Two semantic rules, scoped to `body[data-dsh-maid-atelier]`:
 
 ```css
+/* ROOT matches two host generations without any hashed class name:
+   - DSH 0.2.2-alpha.2 .. 0.4.0-alpha.1: [data-conversation-composer-overlay]:has(> [role="region"]:first-child)
+   - DSH 0.4.0-alpha.2+ (through rc.1): that overlay attribute is gone; the root is the div whose first
+     child is the role=region scrollport that directly owns the stats table:
+     div:has(> [role="region"]:first-child > table)                                            */
 /* base: plain table (all Era A releases) and wide/compact tables (Era B) */
-body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="region"]:first-child) > [role="region"] > table,
-body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="region"]:first-child) > div:last-child {
+body[data-dsh-maid-atelier] :is(ROOT_LEGACY, ROOT_STRUCTURAL) > [role="region"] > table,
+body[data-dsh-maid-atelier] :is(ROOT_LEGACY, ROOT_STRUCTURAL) > div:last-child {
   background: var(--dsw-alias-bg-layer-1) !important;
 }
 /* card layout (host 0.2.3-alpha.4 and later, container < 1024px): rows already own layer-1 */
 @container stats (max-width: 1023px) {
-  body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="region"]:first-child) > [role="region"] > table {
+  body[data-dsh-maid-atelier] :is(ROOT_LEGACY, ROOT_STRUCTURAL) > [role="region"] > table {
     background: transparent !important;
   }
 }
 ```
+
+(The shipped selectors spell `ROOT_LEGACY` as `[data-conversation-composer-overlay]:has(> [role="region"]:first-child)` and `ROOT_STRUCTURAL` as `div:has(> [role="region"]:first-child > table)`.)
+
+- **DSH 0.4.0-alpha.2+ (rc.1)**: the host removed `data-conversation-composer-overlay` from the stats root (`StatsView.tsx`: `<div className={css.root}>`) and the CSS-module class names are build-hashed (`OiOZ0a_root` / `_scroll` / `_toolbar` in the published 0.4.0-rc.1 bundle), so neither the old attribute nor a literal class name is a stable anchor. The structural anchor keys on the DOM contract that survives: root `div` → first child `role="region"` scrollport → direct `<table>`, with the footer toolbar as the root's last direct `div`. It matches exactly one root. The old attribute anchor is kept for 0.2.2-alpha.2 .. 0.4.0-alpha.1.
 
 - Only `background` is written. Padding, margin, borders, colours, fonts, grid, breakpoints and behaviour are untouched.
 - The colour is the theme token, never a hard-coded hex: light `#f8faffb8` → `rgba(248, 250, 255, 0.72)`; dark (`[data-ds-dark-theme]`) `#121f43e6` → `rgba(18, 31, 67, 0.9)`.
@@ -41,7 +50,7 @@ body[data-dsh-maid-atelier] [data-conversation-composer-overlay]:has(> [role="re
 ## When it acts — and when it does not
 
 - The theme is not active (`body[data-dsh-maid-atelier]` missing): zero matches, zero effect.
-- The stats view is not rendered: zero matches. The trajectory view shares `data-conversation-composer-overlay` but its first child is not `role="region"`, so it is excluded.
+- The stats view is not rendered: zero matches. On 0.2.2 .. 0.4.0-alpha.1 the trajectory view shared `data-conversation-composer-overlay` but its first child is not `role="region"`, so it was excluded; on rc.1 it has neither the attribute nor a `role="region"` table scrollport, so the structural anchor excludes it too.
 - The theme is disposed or the plugin's effect is cleaned up: the attribute disappears or the `<style>` node is removed; the surface returns to its original transparent state immediately. No observers, no listeners.
 - Unknown future structure: fail-safe, nothing is matched. This is not a promise to style unseen releases.
 - Out of scope: the empty state `.empty` (no turns), the Statistics tab label, the native session-statistics dialog, the composer token capsule, and every non-stats surface.

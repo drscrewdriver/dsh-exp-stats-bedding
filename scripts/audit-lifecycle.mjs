@@ -30,6 +30,9 @@ for (const tag of tags) {
   const compact = (s) => s.replace(/\s+/g, ' ').trim()
   const anchors = {
     overlayAttr: count(view, /data-conversation-composer-overlay/g),
+    // DSH 0.4.0-alpha.2+ dropped the overlay attribute; the stats root is then
+    // identified structurally as the role=region scrollport that owns the table.
+    regionOwnsTable: /role="region"[\s\S]{0,900}?<table\b/.test(view) ? 1 : 0,
     regionRole: count(view, /role="region"/g),
     tableTag: count(view, /<table\b/g),
     toolbarClass: count(view, /\{css\.toolbar\}/g),
@@ -56,7 +59,7 @@ for (const r of rows) {
 }
 console.log('local upstream:', upstream)
 console.log('tags scanned:', tags.length, '| tags carrying client-ui-stats:', rows.length)
-console.log(['tag', 'version', 'era', 'overlay', 'region', 'table', 'toolbar', 'container:stats', '@container stats', 'rootBg', 'tableBg', 'toolbarBg'].join('\t'))
+console.log(['tag', 'version', 'era', 'overlay', 'regionOwnsTable', 'region', 'table', 'toolbar', 'container:stats', '@container stats', 'rootBg', 'tableBg', 'toolbarBg'].join('\t'))
 for (const r of rows) {
   console.log([r.tag, r.version, r.era, r.anchors.overlayAttr, r.anchors.regionRole, r.anchors.tableTag, r.anchors.toolbarClass, r.containerCss, r.atContainerStats, r.rootOwnsBg, r.tableOwnsBg, r.toolbarOwnsBg].join('\t'))
 }
