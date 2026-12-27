@@ -2,7 +2,9 @@
 
 All notable changes to `dsh-exp-stats-bedding` are recorded here. Format loosely follows Keep a Changelog; versions follow SemVer.
 
-## 0.1.1-rc.1 — 2026-12-27
+## 0.1.1 — 2026-12-27
+
+**正式版**：与 `0.1.1-rc.1` 同构建转正（代码一致，经 rc 通道验证）。
 
 ### Fixed
 

@@ -97,7 +97,7 @@ const styleOf = (doc) => doc.getElementById(STYLE_ID)
 
 test('manifest, host entry and loader registration share one package identity', async () => {
   assert.equal(PKG.name, NAME)
-  assert.equal(PKG.version, '0.1.1-rc.1')
+  assert.equal(PKG.version, '0.1.1')
   assert.match(PKG.description, /short-lived companion patch/i)
   assert.match(PKG.description, /maid-atelier/i)
   assert.equal(PKG.engines.dsh, '>=0.2.2-alpha.2 <0.5.0-0')
